@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-labelledby="t d">
+  <title id="t">Схема передачи файлов между Revit, Renga, AutoCAD, Форум и SCAD</title>
+  <desc id="d">Revit передаёт файл .r2s в Форум и SCAD, Renga передаёт .ifc в Форум и SCAD, AutoCAD передаёт .dxf в Форум и SCAD. SCAD возвращает .dxf в каждую из ТИМ-программ. Форум передаёт модель в SCAD.</desc>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap');
+    svg { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+    .box { fill: #80808a; fill-opacity: 0.16; stroke: #80808a; stroke-opacity: 0.75; stroke-width: 1.3; }
+    .box.calc { fill: #cc6c5c; fill-opacity: 0.18; stroke: #cc6c5c; stroke-opacity: 0.9; }
+    .name { fill: #80808a; font-size: 15px; font-weight: 600; }
+    .link { fill: none; stroke: #80808a; stroke-width: 1.6; }
+    .back { fill: none; stroke: #cc6c5c; stroke-width: 1.6; }
+    .fmt { fill: #80808a; font-size: 12px; font-weight: 600; }
+    .fmt.back-t { fill: #cc6c5c; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8 5L1.5 8.5" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <path class="link" marker-end="url(#ah)" d="M60 220 C60 470 630 470 630 222"/>
+
+  <path class="link" marker-end="url(#ah)" d="M285 64 C180 64 100 92 95 166"/>
+  <path class="link" marker-end="url(#ah)" d="M285 194 L153 194"/>
+  <path class="link" marker-end="url(#ah)" d="M285 324 C180 324 100 296 95 222"/>
+
+  <path class="link" marker-end="url(#ah)" d="M395 52 C490 52 595 80 595 168"/>
+  <path class="back" marker-end="url(#ah)" d="M560 168 C560 105 500 76 397 76"/>
+  <path class="link" marker-end="url(#ah)" d="M395 186 L528 186"/>
+  <path class="back" marker-end="url(#ah)" d="M528 202 L397 202"/>
+  <path class="link" marker-end="url(#ah)" d="M395 336 C490 336 595 308 595 220"/>
+  <path class="back" marker-end="url(#ah)" d="M560 220 C560 283 500 312 397 312"/>
+
+  <text class="fmt" x="190" y="58" text-anchor="middle">.r2s</text>
+  <text class="fmt" x="219" y="184" text-anchor="middle">.ifc</text>
+  <text class="fmt" x="190" y="350" text-anchor="middle">.dxf</text>
+  <text class="fmt" x="468" y="42" text-anchor="middle">.r2s</text>
+  <text class="fmt back-t" x="468" y="102" text-anchor="middle">.dxf</text>
+  <text class="fmt" x="462" y="178" text-anchor="middle">.ifc</text>
+  <text class="fmt back-t" x="462" y="222" text-anchor="middle">.dxf</text>
+  <text class="fmt" x="468" y="356" text-anchor="middle">.dxf</text>
+  <text class="fmt back-t" x="468" y="294" text-anchor="middle">.dxf</text>
+
+  <rect class="box" x="285" y="40" width="110" height="48" rx="6"/>
+  <text class="name" x="340" y="68" text-anchor="middle" dominant-baseline="central">Revit</text>
+  <rect class="box" x="285" y="170" width="110" height="48" rx="6"/>
+  <text class="name" x="340" y="194" text-anchor="middle" dominant-baseline="central">Renga</text>
+  <rect class="box" x="285" y="300" width="110" height="48" rx="6"/>
+  <text class="name" x="340" y="324" text-anchor="middle" dominant-baseline="central">AutoCAD</text>
+
+  <rect class="box calc" x="40" y="170" width="110" height="48" rx="6"/>
+  <text class="name" x="95" y="194" text-anchor="middle" dominant-baseline="central">Форум</text>
+  <rect class="box calc" x="530" y="170" width="110" height="48" rx="6"/>
+  <text class="name" x="585" y="194" text-anchor="middle" dominant-baseline="central">SCAD</text>
+</svg>

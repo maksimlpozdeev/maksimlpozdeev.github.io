@@ -2,8 +2,20 @@
 title: "7 Экспорт аналитики, особенности моделей МКЭ"
 description: ""
 date: "2026-09-01"
-categories: [Revit, AutoCAD, ЛИРА-САПР, SCAD]
+categories: [Revit, AutoCAD, SCAD]
 ---
 
-В разработке.
+::: column-margin
+[← К списку уроков](index.qmd)
+
+[⇲ Скачать материалы курса](https://drive.google.com/drive/folders/1dlvQ6eQCNpVPVrjqIdcA2aRlp87ZvI75?usp=drive_link)
+:::
+
+## Конспект
+
+### Способы формирования конечно-элементных расчетных моделей
+
+![](images\схема_программы.svg)
+
+
 
